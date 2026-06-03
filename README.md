@@ -107,9 +107,3 @@ BinaryBlossoms/
 
 ---
 
-```
-
-I can also make a **more visually appealing version with badges, demo links, and contribution instructions** so it looks like a polished GitHub repo.  
-
-Do you want me to do that next?
-```
